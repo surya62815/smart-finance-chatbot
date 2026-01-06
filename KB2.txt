@@ -1,0 +1,12 @@
+const KB = {
+  budgeting: "Budgeting helps you manage pocket money. Use 50/30/20 → 50% needs, 30% wants, 20% savings.",
+  saving: "Try to save 20–30% of your pocket money monthly.",
+  emergency: "Keep an emergency fund of at least 3 months of your monthly expenses.",
+  career: "Invest in your skills (coding, design, languages).",
+  goals: "Set SMART goals → Specific, Measurable, Achievable, Relevant, Time-bound.",
+  motivation: "Financial discipline today = freedom tomorrow!"
+  hi: "Hello! How can I help you today?",
+  hello: "Hi there! Need budgeting or saving tips?",
+  thanks: "You're welcome!",
+  bye: "Goodbye! Stay smart with your money."
+};
